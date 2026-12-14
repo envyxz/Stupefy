@@ -1,4 +1,4 @@
-# <Full Name>
+# Chaitanya Sahu
 GitHub: [@envyxz](https://github.com/envyxz)
 Discord: entropy00
 College: IIIT Allahabad
